@@ -1,0 +1,12 @@
+{
+  "accounts": [
+    {
+      "name": "my-zoom-account",
+      "accountId": "YOUR_ACCOUNT_ID",
+      "clientId": "YOUR_CLIENT_ID",
+      "clientSecret": "YOUR_CLIENT_SECRET"
+    }
+  ],
+  "downloadDir": "/data/recordings",
+  "defaultPageSize": 30
+}

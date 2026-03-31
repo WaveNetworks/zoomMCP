@@ -1,0 +1,10 @@
+services:
+  zoom-mcp:
+    build: .
+    environment:
+      - ZOOM_CONFIG_PATH=/config/accounts.json
+      - DOWNLOAD_DIR=/data/recordings
+    volumes:
+      - ./config:/config
+      - ./downloads:/data/recordings
+    stdin_open: true
