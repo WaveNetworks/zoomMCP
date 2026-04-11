@@ -1,8 +1,8 @@
 # Zoom Cloud Recordings MCP Server
 
 ## Overview
-MCP server for managing Zoom cloud recordings across multiple Zoom accounts.
-Uses Server-to-Server OAuth for authentication. Agents can add/remove accounts at runtime.
+MCP server for managing Zoom cloud recordings across multiple accounts.
+Uses Server-to-Server OAuth; agents can add/remove accounts at runtime.
 
 ## Tech Stack
 - TypeScript, Node.js 20+, ES modules
